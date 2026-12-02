@@ -21,6 +21,8 @@ Both models are evaluated using **linear evaluation**: freeze the encoder, train
 
 ---
 
+![Linear-evaluation accuracy for SimCLR and BYOL](assets/linear-evaluation.svg)
+
 ## Results
 
 | Metric | SimCLR | BYOL |
