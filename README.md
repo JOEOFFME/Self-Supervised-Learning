@@ -71,8 +71,8 @@ Self-Supervised-Learning/
 │   └── 07-BYOL.ipynb
 │
 ├── train_simclr.py
-├── train_byol.py
-├── linear_eval.py
+├── train_byol.py       # placeholder; use BYOL notebook
+├── linear_eval.py      # placeholder; use experiment notebooks
 └── requirements.txt
 ```
 
@@ -139,17 +139,15 @@ pip install -r requirements.txt
 python train_simclr.py
 ```
 
-### Train BYOL
+The script exists, but the full training environment and execution have not been verified in this documentation review.
 
-```bash
-python train_byol.py
-```
+### Explore/train BYOL
+
+**Current status:** `train_byol.py` contains only `# placeholder` and is not a runnable trainer. Open the BYOL notebook in `Notebooks/` to inspect the implementation; a standalone reproducible training script still needs to be added.
 
 ### Linear evaluation
 
-```bash
-python linear_eval.py
-```
+**Current status:** `linear_eval.py` contains only `# placeholder` and is not runnable. Review the evaluation results documented in this repository; reproducing them requires completing an executable evaluation script or notebook workflow.
 
 ---
 
